@@ -1,0 +1,80 @@
+{
+    "16": {
+        "Publisher": "LHCM",
+        "PayloadSize": 8,
+        "Bytes": {
+            "0": {
+                "1": "Horn",
+                "2": "Home",
+                "4": "HighBeam",
+                "8": "PassBeam",
+                "16": "Left_Joystick",
+                "32": "Right_Joystick",
+                "64": "Up_Joystick",
+                "128": "Down_Joystick"
+            },
+            "1": {
+                "1": "ModeUp_Selector",
+                "2": "ModeDown_Selector",
+                "4": "Ok",
+                "8": "LH_lnd",
+                "16": "RH_lnd",
+                "32": "Horn_Button_Fault"
+            },
+            "2": {
+                "1": "Home_Button_Fault",
+                "8": "High_Beam_Button_Fault"
+            },
+            "3": {
+                "1": "Pass_Beam_Button_Fault"
+            },
+            "4": {
+                "1": "Left_JoyStick_Button_Fault",
+                "4": "Right_JoyStick_Button_Fault",
+                "16": "Up_JoyStick_Button_Fault",
+                "64": "Down_JoyStick_Button_Fault"
+            },
+            "5": {
+                "1": "Mode_Up_Button_Fault",
+                "8": "Mode_Down_Button_Fault"
+            },
+            "6": {
+                "1": "Ok_Button_Fault",
+                "4": "LH_Ind_Button_Fault",
+                "16": "RH_Ind_Button_Fault"
+            },
+            "7": {
+                "1": "LH_LIN_Faults",
+                "4": "LH_Input_Over_Voltage",
+                "8": "LH_Input_Under_Voltage",
+                "16": "LH_LIN_Resp_Error"
+            }
+        }
+    },
+    "17": {
+        "Publisher": "RHCM",
+        "PayloadSize": 3,
+        "Bytes": {
+            "0": {
+                "1": "Kill_Switch",
+                "2": "MIC",
+                "4": "Cruise",
+                "8": "Hazard",
+                "16": "Aux",
+                "32": "KILL_Switch_Button_Fault"
+            },
+            "1": {
+                "1": "Mic_Button_Fault",
+                "4": "Cruise_Button_Fault",
+                "16": "Hazard_Button_Fault"
+            },
+            "2": {
+                "1": "Aux_Button_Fault",
+                "4": "RH_LIN_Faults",
+                "16": "RH_Input_Over_Voltage",
+                "32": "RH_Input_Under_Voltage",
+                "64": "RH_LIN_Resp_Error"
+            }
+        }
+    }
+}

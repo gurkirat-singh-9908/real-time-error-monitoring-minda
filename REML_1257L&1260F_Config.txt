@@ -1,0 +1,3 @@
+Customer_Name = REML
+Switch_Module = 1257L&1260F
+LDF_File = C:\Users\Admin\Desktop\REML_LIN_Switch_V4.0 (1).ldf
